@@ -37,7 +37,7 @@ engine:
   id: copilot
   env:
     COPILOT_PROVIDER_BASE_URL: https://api.openai.com/v1
-    COPILOT_MODEL: gpt-5-mini
+    COPILOT_MODEL: gpt-6-luna
     COPILOT_PROVIDER_API_KEY: ${{ secrets.COPILOT_PROVIDER_API_KEY }}
 
 
